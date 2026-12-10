@@ -1,0 +1,8 @@
+{
+  "id": "paseo-project-model",
+  "name": "Project model",
+  "description": "Use a saved provider and model when starting new agents in each project.",
+  "requirements": {
+    "paseo": ">=0.20.2"
+  }
+}
